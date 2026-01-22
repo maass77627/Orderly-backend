@@ -1,46 +1,124 @@
 {
   "items": [
     {
-      "id": 2,
-      "category": "meeting",
-      "title": "Team Standup",
-      "day": "Tuesday",
+      "id": 1,
+      "category": "appointment",
+      "title": "Doctor Appointment",
+      "day": "Monday",
       "time": "3:00pm",
-      "location": "Zoom",
-      "notes": "about school",
+      "location": "Downtown Clinic",
+      "notes": "Bring insurance card",
       "completed": false
     },
     {
-      "id": 4,
-      "category": "meal",
-      "title": "Dinner",
-      "day": "Thursday",
-      "time": "3:00pm",
-      "mealType": "Dinner",
-      "calories": 650,
-      "notes": "Chicken, rice, vegetables",
-      "completed": false
-    },
-    {
-      "id": 5,
+      "title": "Run",
       "category": "event",
-      "title": "Birthday Party",
-      "day": "Thursday",
-      "time": "3:00pm",
-      "location": "Sarah’s House",
-      "notes": "Bring gift",
-      "completed": false
-    },
-    {
-      "title": "Chicken",
-      "category": "meal",
-      "location": "austin",
+      "location": "Austin, TX",
       "notes": "this is a note",
       "completed": true,
-      "time": "17:06",
-      "day": "Saturday",
+      "time": "10:18",
+      "day": "Sunday",
+      "duration": "1 hour",
+      "id": 3
+    },
+    {
+      "title": "Dentist",
+      "category": "appointment",
+      "location": "Austin, TX",
+      "notes": "bring id",
+      "completed": false,
+      "time": "10:23",
+      "day": "Sunday",
+      "duration": "1 hour",
+      "id": 4
+    },
+    {
+      "title": "Birthday",
+      "category": "event",
+      "location": "Austin",
+      "notes": "this is a note",
+      "completed": true,
+      "time": "10:29",
+      "day": "Tuesday",
       "duration": "1 hour",
       "id": 7
+    },
+    {
+      "title": "Dr",
+      "category": "meeting",
+      "location": "Austin",
+      "notes": "this is a note",
+      "completed": true,
+      "time": "10:34",
+      "day": "Tuesday",
+      "duration": "1 hour",
+      "id": 8
+    },
+    {
+      "title": "e",
+      "category": "appointment",
+      "location": "Austin, TX",
+      "notes": "this is a note",
+      "completed": true,
+      "time": "10:48",
+      "day": "e",
+      "duration": "",
+      "id": 12
+    },
+    {
+      "title": "family get together",
+      "category": "event",
+      "location": "Austin",
+      "notes": "this is a note",
+      "completed": true,
+      "time": "11:12",
+      "day": "Saturday",
+      "duration": "1 hour",
+      "id": 15
+    },
+    {
+      "title": "sandwich",
+      "category": "meal",
+      "location": "Austin",
+      "notes": "this is a note",
+      "completed": true,
+      "time": "11:12",
+      "day": "Saturday",
+      "duration": "1 hour",
+      "id": 16
+    },
+    {
+      "title": "Spaghetti",
+      "category": "meal",
+      "location": "Austin",
+      "notes": "this is a note",
+      "completed": true,
+      "time": "11:14",
+      "day": "Tuesday",
+      "duration": "1",
+      "id": 17
+    },
+    {
+      "title": "Birthday",
+      "category": "event",
+      "location": "Austin",
+      "notes": "this is a note",
+      "completed": true,
+      "time": "12:54",
+      "day": "Tuesday",
+      "duration": "1",
+      "id": 18
+    },
+    {
+      "title": "Salad",
+      "category": "meal",
+      "location": "Austin",
+      "notes": "this is a note",
+      "completed": true,
+      "time": "13:34",
+      "day": "Tuesday",
+      "duration": "1",
+      "id": 19
     }
   ]
 }
