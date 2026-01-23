@@ -37,7 +37,7 @@
       "category": "event",
       "location": "Austin",
       "notes": "this is a note",
-      "completed": true,
+      "completed": false,
       "time": "10:29",
       "day": "Tuesday",
       "duration": "1 hour",
@@ -64,17 +64,6 @@
       "day": "e",
       "duration": "",
       "id": 12
-    },
-    {
-      "title": "family get together",
-      "category": "event",
-      "location": "Austin",
-      "notes": "this is a note",
-      "completed": true,
-      "time": "11:12",
-      "day": "Saturday",
-      "duration": "1 hour",
-      "id": 15
     },
     {
       "title": "sandwich",
@@ -119,6 +108,28 @@
       "day": "Tuesday",
       "duration": "1",
       "id": 19
+    },
+    {
+      "title": "Work",
+      "category": "meeting",
+      "location": "Austin",
+      "notes": "bring coffee",
+      "completed": true,
+      "time": "12:39",
+      "day": "Wednesday",
+      "duration": "1 hour",
+      "id": 20
+    },
+    {
+      "title": "HEB",
+      "category": "errand",
+      "location": "Austin",
+      "notes": "bring grocery list",
+      "completed": true,
+      "time": "12:46",
+      "day": "Wednesday",
+      "duration": "1 hour",
+      "id": 21
     }
   ]
 }
